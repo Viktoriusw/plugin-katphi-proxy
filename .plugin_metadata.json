@@ -1,0 +1,9 @@
+{
+  "plugin_id": "proxy",
+  "installed_at": "2026-07-29T21:09:22.275930",
+  "checksum": "530989bafc401b7298d1428e7e444b34af729c2f25b007d96a01a2f14eaf9eb0",
+  "size_bytes": 46025,
+  "file_count": 12,
+  "source": "backend",
+  "version": "1.0.0"
+}
