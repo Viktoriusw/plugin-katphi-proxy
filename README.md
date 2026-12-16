@@ -1,12 +1,12 @@
 # Proxy Management
 
-Plugin premium para el navegador [Katphi](https://katphi.com).
+Plugin gratuito y de código abierto para el navegador [Katphi](https://katphi.com).
 
 | | |
 |---|---|
 | Identificador | `proxy` |
 | Versión | 1.0.0 |
-| Tipo | Premium (requiere licencia del backend de Katphi) |
+| Tipo | Gratuito (código abierto, MIT) |
 | Navegador mínimo | >=1.0.0 |
 
 Gestión avanzada de proxies con rotación automática, validación y estadísticas de rendimiento
@@ -22,7 +22,7 @@ Gestión avanzada de proxies con rotación automática, validación y estadísti
 
 ## Instalación
 
-Se instala desde la Plugin Store del navegador con una cuenta que tenga licencia. Este repositorio contiene la misma versión que distribuye la tienda.
+Se instala gratis desde la Plugin Store del navegador. Este repositorio contiene la misma versión que distribuye la tienda.
 
 ## Licencia
 
